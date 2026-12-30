@@ -1,20 +1,4 @@
-{
-  "country": "Myanmar",
-  "regions": [
-    {
-      "name": "Yangon",
-      "code": "01",
-      "type": "City"
-    },
-    {
-      "name": "Mandalay",
-      "code": "02",
-      "type": "City"
-    },
-    {
-      "name": "Naypyidaw",
-      "code": "06",
-      "type": "Capital"
-    }
-  ]
-}
+Town,City,Code
+Hlaingtharyi,Yangon,01-1
+Dagon,Mandalay,02-1
+Pyinmana,Naypyidaw,06-1
